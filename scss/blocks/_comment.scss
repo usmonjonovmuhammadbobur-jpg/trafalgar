@@ -1,0 +1,138 @@
+.comment {
+    margin: 128px 0
+}
+
+.comment__top {
+    background: #1A4EF2;
+    background: linear-gradient(17deg, #1a4ef2 0%, #6a0ef2 100%);
+    border-radius: 24px;
+    padding: 64px 0 78px 0;
+    position: relative;
+    margin-bottom: 42px
+}
+
+.comment__top::before {
+    content: "";
+    background-image: url(./img/dot.png);
+    background-size: cover;
+    width: 131px;
+    height: 115px;
+    display: block;
+    position: absolute;
+    transform: translateX(-40%);
+    bottom: 39px
+}
+
+.comment__top::after {
+    content: "";
+    background-image: url(./img/white-dot.png);
+    background-size: cover;
+    width: 132px;
+    height: 115px;
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: -4.1%
+}
+
+.comment__title {
+    color: #fff;
+    text-align: center;
+    font-size: 36px
+}
+
+.comment__line {
+    background-color: #fff;
+    width: 56px;
+    height: 2px;
+    margin: 25px auto 0 auto
+}
+
+.commenttopinner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 66px
+}
+
+.commenttopinner_left {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    gap: 25px
+}
+
+.commenttopinner_img {
+    border: 4px solid #fff;
+    border-radius: 50%
+}
+
+.commenttopinner_name {
+    color: #fff;
+    font-size: 22px;
+    line-height: 35px
+}
+
+.commenttopinner_job {
+    font-size: 18px;
+    color: #fff;
+    opacity: .85
+}
+
+.commenttopinner_right {
+    width: 40%
+}
+
+.commenttopinner_text {
+    color: #fff;
+    font-size: 18px;
+    opacity: .9;
+    letter-spacing: 1px
+}
+
+.comment__bottom,
+.commentbottominner,
+.comment__bottom_navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.commentbottominner {
+    gap: 89px
+}
+
+.comment__bottom_navbar {
+    gap: 18px
+}
+
+.commentbottomnavbar__list:first-child {
+    opacity: 1
+}
+
+.commentbottomnavbar__list {
+    list-style: none;
+    width: 18px;
+    height: 18px;
+    background-color: #1A4EF2;
+    border-radius: 50%;
+    opacity: .3;
+    cursor: pointer
+}
+
+.commentbottomnavbar__list:hover {
+    opacity: 1;
+    transition: 0.3s ease
+}
+
+.comment__bottom_btn {
+    cursor: pointer;
+    border: none;
+    background: none;
+    display: flex
+}
+
+.comment__bottom_btn:hover {
+    transform: scale(1.1);
+    transition: 0.3s ease
+}

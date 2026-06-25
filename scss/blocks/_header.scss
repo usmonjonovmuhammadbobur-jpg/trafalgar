@@ -1,0 +1,44 @@
+.header__nav {
+    display: flex;
+    align-items: center
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    width: 679px;
+    justify-content: space-between
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 135px
+}
+
+.header__nav-item:first-child {
+    .header__nav-item--link {
+        font-family: ' Mulish';
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #1F1534;
+        opacity: 100%
+    }
+}
+
+.header__nav-item--link:hover {
+    color: #1F1534;
+    opacity: 90%
+}
+
+.header__nav-item--link {
+    width: 110px;
+    font-weight: 500;
+    font-size: 17px;
+    letter-spacing: 0;
+    color: #1F1534;
+    opacity: .3;
+    margin-left: 50px
+}

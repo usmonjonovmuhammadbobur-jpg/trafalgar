@@ -1,0 +1,591 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.comment {
+  margin: 128px 0;
+}
+
+.comment__top {
+  background: #1A4EF2;
+  background: linear-gradient(17deg, #1a4ef2 0%, #6a0ef2 100%);
+  border-radius: 24px;
+  padding: 64px 0 78px 0;
+  position: relative;
+  margin-bottom: 42px;
+}
+
+.comment__top::before {
+  content: "";
+  background-image: url(./img/dot.png);
+  background-size: cover;
+  width: 131px;
+  height: 115px;
+  display: block;
+  position: absolute;
+  transform: translateX(-40%);
+  bottom: 39px;
+}
+
+.comment__top::after {
+  content: "";
+  background-image: url(./img/white-dot.png);
+  background-size: cover;
+  width: 132px;
+  height: 115px;
+  display: block;
+  position: absolute;
+  top: 5px;
+  right: -4.1%;
+}
+
+.comment__title {
+  color: #fff;
+  text-align: center;
+  font-size: 36px;
+}
+
+.comment__line {
+  background-color: #fff;
+  width: 56px;
+  height: 2px;
+  margin: 25px auto 0 auto;
+}
+
+.commenttopinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 66px;
+}
+
+.commenttopinner_left {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.commenttopinner_img {
+  border: 4px solid #fff;
+  border-radius: 50%;
+}
+
+.commenttopinner_name {
+  color: #fff;
+  font-size: 22px;
+  line-height: 35px;
+}
+
+.commenttopinner_job {
+  font-size: 18px;
+  color: #fff;
+  opacity: 0.85;
+}
+
+.commenttopinner_right {
+  width: 40%;
+}
+
+.commenttopinner_text {
+  color: #fff;
+  font-size: 18px;
+  opacity: 0.9;
+  letter-spacing: 1px;
+}
+
+.comment__bottom,
+.commentbottominner,
+.comment__bottom_navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.commentbottominner {
+  gap: 89px;
+}
+
+.comment__bottom_navbar {
+  gap: 18px;
+}
+
+.commentbottomnavbar__list:first-child {
+  opacity: 1;
+}
+
+.commentbottomnavbar__list {
+  list-style: none;
+  width: 18px;
+  height: 18px;
+  background-color: #1A4EF2;
+  border-radius: 50%;
+  opacity: 0.3;
+  cursor: pointer;
+}
+
+.commentbottomnavbar__list:hover {
+  opacity: 1;
+  transition: 0.3s ease;
+}
+
+.comment__bottom_btn {
+  cursor: pointer;
+  border: none;
+  background: none;
+  display: flex;
+}
+
+.comment__bottom_btn:hover {
+  transform: scale(1.1);
+  transition: 0.3s ease;
+}
+
+.footer {
+  background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+  margin-top: 201px;
+  height: 432px;
+}
+
+.footer__col {
+  display: flex;
+  align-items: center;
+}
+
+.footer__image {
+  display: inline-block;
+  background-color: #fff;
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+}
+
+.footer__top-title {
+  color: #fff;
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 22px;
+}
+
+.footer__top-text {
+  color: #fff;
+  width: 391px;
+  font-family: "Mulish";
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  margin-bottom: 32px;
+}
+
+.footer__link {
+  color: #fff;
+  font-family: "Mulish";
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+
+.footer__bottom {
+  display: flex;
+}
+
+.footer__top {
+  width: 391px;
+  margin-right: 145px;
+  margin-top: 118px;
+}
+
+.footer__img {
+  display: flex;
+  align-items: center;
+  margin-left: 12px;
+}
+
+.footer__bottom-title {
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  color: #fff;
+}
+
+.footer__bottom-section {
+  margin-right: 60px;
+  width: 120px;
+}
+
+.footer__bottom-item {
+  font-family: " Mulish";
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 38px;
+  letter-spacing: 0%;
+}
+
+.footer__bottom-link {
+  color: #fff;
+}
+
+.footer__bottom {
+  margin-top: 109px;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.header__list {
+  display: flex;
+  align-items: center;
+  width: 679px;
+  justify-content: space-between;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 135px;
+}
+
+.header__nav-item:first-child .header__nav-item--link {
+  font-family: " Mulish";
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1F1534;
+  opacity: 100%;
+}
+
+.header__nav-item--link:hover {
+  color: #1F1534;
+  opacity: 90%;
+}
+
+.header__nav-item--link {
+  width: 110px;
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: 0;
+  color: #1F1534;
+  opacity: 0.3;
+  margin-left: 50px;
+}
+
+.intro {
+  margin-top: 80px;
+  margin-bottom: 113px;
+}
+
+.intro__boxs {
+  display: flex;
+  align-items: center;
+}
+
+.intro__box {
+  margin-right: 90px;
+}
+
+.intro__slogan {
+  width: 427px;
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+}
+
+.intro__text {
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 38px;
+  letter-spacing: 0;
+  color: #7D7D7D;
+}
+
+.intro__list {
+  display: flex;
+  margin-top: 101px;
+}
+
+.intro__item {
+  margin-right: 16px;
+}
+
+.intro__link {
+  display: inline-block;
+  background-color: #717CFF;
+  color: #fff;
+  font-size: 18px;
+  padding: 14px 40px;
+  border-radius: 55px;
+  margin-top: 42px;
+}
+
+.latest__list {
+  display: flex;
+  margin-bottom: 67px;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  font-style: bold;
+  margin-bottom: 30px;
+}
+
+.latest__title {
+  text-align: center;
+  font-size: 36px;
+  font-style: bold;
+  margin-bottom: 28px;
+}
+
+.latest__item {
+  width: 351px;
+  height: 505px;
+  margin-right: 44px;
+  box-shadow: 6px 7px 26px -2px rgba(0, 0, 0, 0.68);
+  border-radius: 20px;
+}
+
+.lastest__item-title {
+  padding-left: 23px;
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  margin-bottom: 14px;
+}
+
+.latest__item-text {
+  padding-left: 23px;
+  font-family: "Mulish";
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: #7D7987;
+  margin-bottom: 25px;
+}
+
+.latest__item-box {
+  width: 251px;
+}
+
+.latest__underline {
+  width: 56px;
+  height: 2px;
+  background-color: #000;
+  margin: 10px auto;
+  margin-bottom: 79px;
+}
+
+.link {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  border: 2px solid rgb(69, 143, 246);
+  border-radius: 55px;
+  padding: 18px 51px 16px 51px;
+  color: #fff;
+  background-color: rgb(69, 143, 246);
+}
+
+.link--light {
+  color: rgb(69, 143, 246);
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.link--download {
+  background: url(../img/download.png) no-repeat 150px center;
+  padding-right: 68px;
+}
+
+.latest__link {
+  font-family: "Mulish";
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  margin-left: 23px;
+  color: #4089ED;
+}
+
+.product__list {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+}
+
+.product__item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 229px;
+}
+
+.product__item:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+.product__item:nth-child(odd) .product__item-content {
+  width: 420px;
+}
+
+.product__title {
+  font-family: "Mulish";
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 56px;
+  letter-spacing: 0%;
+  margin-bottom: 38px;
+}
+
+.product__item_description {
+  font-family: "Mulish";
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+}
+
+.product__item-content {
+  width: 486px;
+  margin-left: 137px;
+}
+
+.product__item-comment {
+  width: 486px;
+  margin-right: 137px;
+}
+
+.product__underline {
+  width: 56px;
+  height: 2px;
+  background-color: #000;
+  margin-bottom: 33px;
+}
+
+.service {
+  background: url(../img/service__bg.png) no-repeat center left;
+  margin-bottom: 220px;
+  background-size: contain;
+}
+
+.service__list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  margin-bottom: 34px;
+  width: 1120px;
+  position: relative;
+}
+
+.service__item {
+  width: 350px;
+  padding: 166px 45px 47px 35px;
+  margin-right: 35px;
+  margin-bottom: 35px;
+  border-radius: 20px;
+  box-shadow: 10px 40px 50px 0 rgba(229, 233, 246, 0.4);
+  background-image: url(../img/lupa.png);
+  background-repeat: no-repeat;
+  background-position-x: 38px;
+  background-position-y: 58px;
+  background-color: #fff;
+}
+
+.service__item:nth-child(2) {
+  background-image: url(../img/second.png);
+}
+
+.service__item:nth-child(4) {
+  background-image: url(../img/info.png);
+}
+
+.service__item:nth-child(5) {
+  background-image: url(../img/emerency.png);
+}
+
+.service__item:nth-child(3) {
+  margin-right: 0;
+  background-image: url(../img/personal.png);
+}
+
+.service__item:nth-child(6) {
+  margin-right: 0;
+  background-image: url(../img/tracking.png);
+}
+
+.service__item-title {
+  font-family: " Mulish";
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 56px;
+  letter-spacing: 0%;
+}
+
+.service__list::after {
+  position: absolute;
+}
+
+.service__item-text {
+  font-family: " Mulish";
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  width: 266px;
+  color: #7D7987;
+}
+
+.service__text {
+  text-align: center;
+  width: 952px;
+  margin: 0 auto;
+  margin-bottom: 80px;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+}
+
+.service__container {
+  margin-bottom: 220px;
+}
+
+.underline {
+  width: 56px;
+  height: 2px;
+  background-color: #000;
+  margin: 10px auto;
+  margin-bottom: 33px;
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,54 @@
+.product__list {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between
+}
+
+.product__item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 229px
+}
+
+.product__item:nth-child(odd) {
+    flex-direction: row-reverse;
+
+    .product__item-content {
+        width: 420px
+    }
+}
+
+.product__title {
+    font-family: 'Mulish';
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    margin-bottom: 38px
+}
+
+.product__item_description {
+    font-family: 'Mulish';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    margin-bottom: 40px
+}
+
+.product__item-content {
+    width: 486px;
+    margin-left: 137px
+}
+
+.product__item-comment {
+    width: 486px;
+    margin-right: 137px
+}
+
+.product__underline {
+    width: 56px;
+    height: 2px;
+    background-color: #000;
+    margin-bottom: 33px
+}

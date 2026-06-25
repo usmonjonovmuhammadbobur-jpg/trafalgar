@@ -1,0 +1,94 @@
+.footer {
+    background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+    margin-top: 201px;
+    height: 432px
+}
+
+.footer__col {
+    display: flex;
+    align-items: center
+}
+
+.footer__image {
+    display: inline-block;
+    background-color: #fff;
+    width: 41px;
+    height: 41px;
+    border-radius: 50%
+}
+
+.footer__top-title {
+    color: #fff;
+    font-family: 'Mulish';
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 22px
+}
+
+.footer__top-text {
+    color: #fff;
+    width: 391px;
+    font-family: 'Mulish';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-bottom: 32px
+}
+
+.footer__link {
+    color: #fff;
+    font-family: 'Mulish';
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%
+}
+
+.footer__bottom {
+    display: flex
+}
+
+.footer__top {
+    width: 391px;
+    margin-right: 145px;
+    margin-top: 118px
+}
+
+.footer__img {
+    display: flex;
+    align-items: center;
+    margin-left: 12px
+}
+
+.footer__bottom-title {
+    font-family: 'Mulish';
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 60px;
+    letter-spacing: 0%;
+    color: #fff
+}
+
+.footer__bottom-section {
+    margin-right: 60px;
+    width: 120px
+}
+
+.footer__bottom-item {
+    font-family: ' Mulish';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 38px;
+    letter-spacing: 0%
+}
+
+.footer__bottom-link {
+    color: #fff
+}
+
+.footer__bottom {
+    margin-top: 109px
+}

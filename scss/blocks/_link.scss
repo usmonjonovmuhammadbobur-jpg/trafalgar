@@ -1,0 +1,31 @@
+.link {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 60px;
+    letter-spacing: 0%;
+    border: 2px solid rgb(69 143 246);
+    border-radius: 55px;
+    padding: 18px 51px 16px 51px;
+    color: #fff;
+    background-color: rgb(69 143 246)
+}
+
+.link--light {
+    color: rgb(69 143 246);
+    background-color: #fff0
+}
+
+.link--download {
+    background: url(../img/download.png) no-repeat 150px center;
+    padding-right: 68px
+}
+
+.latest__link {
+    font-family: 'Mulish';
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-left: 23px;
+    color: #4089ED
+}

@@ -1,0 +1,51 @@
+.intro {
+    margin-top: 80px;
+    margin-bottom: 113px
+}
+
+.intro__boxs {
+    display: flex;
+    align-items: center
+}
+
+.intro__box {
+    margin-right: 90px
+}
+
+.intro__slogan {
+    width: 427px;
+    font-family: 'Mulish';
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    margin-bottom: 20px
+}
+
+.intro__text {
+    font-family: 'Roboto';
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 38px;
+    letter-spacing: 0;
+    color: #7D7D7D
+}
+
+.intro__list {
+    display: flex;
+    margin-top: 101px
+}
+
+.intro__item {
+    margin-right: 16px
+}
+
+.intro__link {
+    display: inline-block;
+    background-color: #717CFF;
+    color: #fff;
+    font-size: 18px;
+    padding: 14px 40px;
+    border-radius: 55px;
+    margin-top: 42px
+}

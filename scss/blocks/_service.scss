@@ -1,0 +1,95 @@
+.service {
+    background: url(../img/service__bg.png) no-repeat center left;
+    margin-bottom: 220px;
+    background-size: contain
+}
+
+.service__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    margin-bottom: 34px;
+    width: 1120px;
+    position: relative
+}
+
+.service__item {
+    width: 350px;
+    padding: 166px 45px 47px 35px;
+    margin-right: 35px;
+    margin-bottom: 35px;
+    border-radius: 20px;
+    box-shadow: 10px 40px 50px 0 #E5E9F666;
+    background-image: url(../img/lupa.png);
+    background-repeat: no-repeat;
+    background-position-x: 38px;
+    background-position-y: 58px;
+    background-color: #fff
+}
+
+.service__item:nth-child(2) {
+    background-image: url(../img/second.png)
+}
+
+.service__item:nth-child(4) {
+    background-image: url(../img/info.png)
+}
+
+.service__item:nth-child(5) {
+    background-image: url(../img/emerency.png)
+}
+
+.service__item:nth-child(3) {
+    margin-right: 0;
+    background-image: url(../img/personal.png)
+}
+
+.service__item:nth-child(6) {
+    margin-right: 0;
+    background-image: url(../img/tracking.png)
+}
+
+.service__item-title {
+    font-family: ' Mulish';
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    letter-spacing: 0%
+}
+
+.service__list::after {
+    position: absolute
+}
+
+.service__item-text {
+    font-family: ' Mulish';
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    width: 266px;
+    color: #7D7987
+}
+
+.service__text {
+    text-align: center;
+    width: 952px;
+    margin: 0 auto;
+    margin-bottom: 80px;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%
+}
+
+.service__container {
+    margin-bottom: 220px
+}
+
+.underline {
+    width: 56px;
+    height: 2px;
+    background-color: #000;
+    margin: 10px auto;
+    margin-bottom: 33px
+}
